@@ -1,0 +1,40 @@
+#The Assets
+````
+*Images
+ -Menus:
+ -Battleship Wallpaper
+*Map:
+ -Ocean
+ -Ocean with Islands
+ -Port
+ -Deep Ocean
+*Ship:
+ -Cruiser
+ -Destroyer
+ -Aircraft Carrier
+ -Patrol Boat
+ -Battleship
+ -Submarine
+*Obstacle:
+ -Islands
+ -Sealife
+ -Coral
+*Sounds
+ -BGM: 
+ -Waves
+ -Warring
+ -Combat Initiated
+ -Main Menu
+ -LAN Menu
+ -NET Menu
+ -The Very Best (Hi Score theme)
+ -Our Score
+ -Credits
+*Sound Bite:
+ -Sonar
+ -Cannon Fire
+ -Minigun Fire
+ -Missed
+ -Hit
+ -Torpedo
+ -Turn Over
