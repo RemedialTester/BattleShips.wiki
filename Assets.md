@@ -1,5 +1,4 @@
-#The Assets
-````
+These are the Assets that are expected to be used in the game
 *Images
  -Menus:
  -Battleship Wallpaper
