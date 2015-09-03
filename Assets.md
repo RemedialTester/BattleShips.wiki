@@ -1,7 +1,9 @@
-These are the Assets that are expected to be used in the game
+These are the Assets that are expected to be used in the game:
+````
 *Images
  -Menus:
- -Battleship Wallpaper
+  -Battleship Wallpaper1
+  -Battleship Wallpaper2
 *Map:
  -Ocean
  -Ocean with Islands
