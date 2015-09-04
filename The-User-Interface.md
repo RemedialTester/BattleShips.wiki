@@ -1,5 +1,5 @@
 ###The Start Screen:
-The Start Screen has the image of a battleship in combat with another, neither having any definitive marks on the ships. A start button transitions between transparent and opaque over the course of 8 seconds. Once selected the screen will transition to the main menu, there is no difference in the 
+The Start Screen has the image of a battleship in combat with another, neither having any definitive marks on the ships. A start button transitions between transparent and opaque over the course of 8 seconds. Once selected the screen will transition to the main menu.
 ###Main Menu:
 The main menu’s background is screen of the battleship traveling on the ocean. 
 The text for what the button does is also contained as part of the button, if either the text or the barrel is clicked, the scene will transition to another position on the ship.
